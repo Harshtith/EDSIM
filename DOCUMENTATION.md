@@ -516,6 +516,7 @@ The following distinction applies:
 **AI-assisted component:**
 
 - The HTML demonstration interface in `Demo/ed_simulator.html` was generated with AI assistance to provide an accessible visual demonstration of the project.
+- Assistance with research on complex mathematical techniques and distributions
 
 The HTML demonstration is separate from the independently developed mathematical and Python modelling work.
 
